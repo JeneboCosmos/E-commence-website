@@ -1,0 +1,281 @@
+/* Navbar.css */
+.navbar {
+  background-color: forestgreen;
+  color: #fff;
+  padding: 14px 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  
+  
+  
+ 
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Links styles */
+.nav-links {
+  display: flex;
+  align-items: center;
+}
+
+.nav-link {
+  margin-left: 20px;
+  color: #fff;
+  text-decoration: none;
+  transition: .4s;
+  font-size: larger;
+}
+
+.cart-auth {
+  display: flex;
+  align-items: center;
+}
+
+.user {
+  margin-left: 20px;
+  color: #fff;
+  font-weight: bold;
+}
+
+.btn-logout,
+.btn-login {
+  margin-left: 20px;
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* Hamburger Menu */
+.hamburger {
+  font-size: 30px;
+  color: #fff;
+  cursor: pointer;
+  display: none; /* Hidden by default */
+}
+.cart-icon {
+  position: relative;
+  display: inline-block;
+  padding: 5px 10px;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -5px;
+  right: -10px;
+  background-color: red;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.search-form {
+  display: flex;
+  
+  align-items: center;
+  margin: 0 20px;
+  width: 5rem;
+}
+.search-box {
+  background-color: #e65c00;
+  width: 16rem;
+  display: flex;
+  border-radius: .6rem;
+}
+.ma {
+  display: flex;
+  width: 16rem;
+  
+}
+
+.search-input {
+  flex: 1;
+  padding: 5px 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+.search-btn {
+  background-color: #ff6600;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  margin-left: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  height: 2.6rem;
+  justify-content: center;
+  align-items: center;
+  margin-top: .2rem;
+  font-size: 1rem;
+  
+}
+
+.search-btn:hover {
+  background-color: #e65c00;
+}
+
+.cart-icon {
+  position: relative;
+  display: inline-block;
+  padding: 5px 10px;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -5px;
+  right: -10px;
+  background-color: red;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.user-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-toggle {
+  background: transparent;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: white;
+  color: black;
+  border-radius: 5px;
+  overflow: hidden;
+  min-width: 150px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.dropdown-menu li {
+  list-style: none;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.dropdown-menu li:last-child {
+  border-bottom: none;
+}
+
+.dropdown-menu a,
+.dropdown-menu button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 0;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.dropdown-menu a:hover,
+.dropdown-menu button:hover {
+  background-color: #f0f0f0;
+}
+
+
+
+/* Mobile Responsive Styles */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; /* Hide links by default */
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 20%;
+    opacity: 84%;
+    border-radius: 5px;
+    background-color: #333131;
+    text-align: center;
+  }
+ 
+
+  .nav-links.open {
+    display: flex; /* Show when hamburger is clicked */
+  }
+
+  .nav-link {
+    margin: 10px 0;
+  }
+
+  .hamburger {
+    display: block; /* Show hamburger icon on small screens */
+    margin-left: -4rem;
+    font-size: 1.6rem;
+  }
+  
+
+
+
+
+
+.login-icon, .cart-icon {
+  font-size: 1.2rem;
+  margin-left: 15px;
+  color: inherit;
+}
+
+.cart-badge {
+  background-color: red;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 50%;
+  font-size: 0.7rem;
+  margin-left: 2px;
+  position: relative;
+  top: -10px;
+  left: -5px;
+}
+
+}
+
+

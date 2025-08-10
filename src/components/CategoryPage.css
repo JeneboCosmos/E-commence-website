@@ -1,0 +1,20 @@
+/* src/App.css */
+
+.category-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .category-item {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    width: 150px;
+  }
+  
+  .category-item img {
+    max-width: 100%;
+    height: auto;
+  }
+  

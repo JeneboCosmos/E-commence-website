@@ -1,0 +1,173 @@
+/* src/HomePage.css */
+homepage {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem;
+  background-color: #f4f4f4;
+}
+.messi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem;
+  background-color: #f4f4f4;
+  flex-wrap: wrap;
+}
+.imag {
+  height: 20rem;
+  width: 25rem;
+}
+.text {
+  height: 20rem;
+  width: 37rem;
+  text-align: center;
+}
+.homepage {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem;
+  background-image: url('../assets/kkkkkk.PNG');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #333; /* Adjust text color for better contrast */
+}
+
+
+.text-container {
+  max-width: 50%;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: orange;
+}
+
+p {
+  margin-bottom: 1.5rem;
+  color: rgb(164, 170, 170);
+}
+
+.cta-button {
+  padding: 10px 20px;
+  background-color: #e8491d;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.image-container {
+  max-width: 30%;
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+.image {
+ 
+  height: 6rem;
+  width: 6rem;
+  border-radius: 4rem;
+  margin-left: .4rem;
+  border: solid; color: crimson;
+}
+.imagee {
+ 
+  height: .0rem;
+  width: .0rem;
+  border-radius: 4rem;
+  margin-left: .4rem;
+  
+}
+.content {
+  justify-content: center;
+  display: flex;
+  align-items: center;
+}
+.content p{
+  color: #9b9292;
+}
+.boyy {
+  color: orange;
+  font-weight: bold;
+  font-size: 2rem;
+  justify-content: center;
+  align-items: center;
+  margin-left: 22rem;
+}
+.feature {
+  width: 100%;
+  background-color: aliceblue;
+  height: 15rem;
+  display: flex;
+  margin-top: 1rem;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+
+
+
+
+
+/* Mobile Responsive Styles */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+  h3 {
+    font-size: .6rem;
+    margin-bottom: 1rem;
+  }
+  p {
+    margin-bottom: 2rem;
+    font-size: .7rem;
+    
+  }
+  .content {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    height: 1rem;
+    width: 8rem;
+  }
+  .content p{
+    color: #9b9292;
+    font-size: .7rem;
+  }
+  .boyy {
+    color: orange;
+    font-weight: bold;
+    font-size: 1rem;
+    justify-content: center;
+    align-items: center;
+    margin-left: 22rem;
+  }
+  .feature {
+    width: 100%;
+    
+    height: 15rem;
+    display: flex;
+    margin-top: 1rem;
+    align-items: center;
+    justify-content: center;
+  }
+  .image {
+ 
+    height: 3rem;
+    width: 3rem;
+    border-radius: 4rem;
+    margin-left: .4rem;
+    border: solid; color: crimson;
+  }
+  
+}

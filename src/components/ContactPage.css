@@ -1,0 +1,118 @@
+/* ContactPage.css */
+  .container {
+    padding: 10px;
+    width: 20rem;
+    margin: 0 10%;
+    
+    height: 13rem;
+    margin-top: 2rem;
+    margin-bottom: -23rem;
+    
+    
+    
+    
+  }
+  
+  
+  .con {
+    display: flex;
+    text-align: center;
+    flex-direction: row;
+    
+    
+    
+    
+  }
+  
+  .form {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    width: 20rem;
+    margin-left: -6rem;
+    margin-top: 2rem;
+    height: 70rem;
+    
+    
+    
+  }
+  
+  .label {
+    margin-bottom: 10px;
+    width: 25rem;
+  }
+  
+  .input {
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    width: 25rem;
+  }
+  
+  .textarea {
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    height: 100px;
+    width: 25rem;
+  }
+  
+  .button {
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #007bff;
+    color: #fff;
+    cursor: pointer;
+    margin-left: 4rem;
+    width: 70%;
+  }
+  
+  .successMessage {
+    color: green;
+  }
+  .name-column {
+    width: 80px;  /* Smaller widths for compact display */
+    font-size: .8rem;
+    color: #999595;
+  }
+  .name-columnn {
+    font-size: .8rem;
+    color: #999595;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  @media(max-width: 768px){
+    .html{
+        font-size: 55%;
+  
+    }
+    #men{
+        display: block;
+        opacity: 1;
+    }
+    .con {
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+    }
+    .cosmos {
+      margin-top: 10rem;
+    }
+  }
+
+

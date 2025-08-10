@@ -1,0 +1,144 @@
+/* General container styles */
+.container {
+    padding: 16px;
+    background-color: #fff;
+  }
+  
+  /* Welcome section */
+  .wel {
+    width: 100%;
+    background-color: blue;
+    height: 20rem;
+    margin-top: 0rem;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    border-radius: 1rem;
+    margin-bottom: 3rem;
+  }
+  
+  /* Heading */
+  
+  /* Button container */
+  .button-container {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+  }
+  
+  /* Button styles */
+  .button {
+    padding: 10px 10px;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    cursor: pointer;
+    margin: 1px;
+  }
+  
+  /* Product list */
+  .product-list {
+    display: flex;
+    width: 55rem;
+    flex-wrap: wrap;
+  }
+  
+  /* Product item */
+  .product-item {
+    padding: 16px;
+    justify-content: center;
+    align-items: center;
+    width: 10rem;
+    height: 23rem;
+    margin: 1% 1%;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  /* Product image */
+  .product-image {
+    width: 80%;
+    height: 36%;
+    max-width: 200px;
+    margin-bottom: 10px;
+  }
+  
+  /* Product title */
+  .product-title {
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  
+  /* Product price */
+  .product-price {
+    font-size: 18px;
+    color: #333;
+  }
+  
+  /* Product category */
+  .product-category {
+    font-size: 14px;
+    color: #666;
+  }
+  
+  /* Add to cart button */
+  .add-to-cart-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    background-color: #007bff;
+    color: #fff;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+  
+  /* Pagination */
+  .pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+  }
+  
+  .page-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    cursor: pointer;
+    margin: 5px;
+  }
+  
+  /* Hover effects */
+  .product-item:hover {
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+  }
+  
+  /* Mobile responsiveness */
+  @media (max-width: 768px) {
+    .product-list {
+      flex-direction: row;
+      align-items: center;
+      width: 100%;
+    }
+  
+    .product-item {
+      width: 90%;
+      margin-bottom: 20px;
+    }
+  
+    .wel {
+      height: 15rem;
+    }
+  
+    .button-container {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+  

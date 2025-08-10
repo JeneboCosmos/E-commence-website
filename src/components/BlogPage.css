@@ -1,0 +1,46 @@
+/* BlogPage.css */
+.container {
+    padding: 20px;
+  }
+  
+  .blogList {
+    margin-bottom: 20px;
+  }
+  
+  .blogItem {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .formContainer {
+    margin-top: 20px;
+  }
+  
+  .form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .input {
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 16px;
+  }
+  
+  .textarea {
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    min-height: 100px;
+  }
+  
+  .button {
+    padding: 10px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+  }
+  

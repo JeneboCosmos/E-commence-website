@@ -1,0 +1,154 @@
+.admin-dashboard {
+  padding: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed; /* Enforce fixed layout */
+}
+
+th, td {
+  padding: 10px;
+  
+  
+  
+  border: 4rem solid #f85904;
+  text-align: left;
+  word-wrap: break-word; /* Ensure text wraps within cells */
+}
+
+th {
+  background-color: #cb3c3c;
+ 
+}
+
+td img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+td:nth-child(1) { width: 10%;}
+td:nth-child(2) { width: 10%;}
+td:nth-child(3) { width: 10%;}  /* Brand column */
+td:nth-child(4) {width: 10%;}
+td:nth-child(5) { width: 10%;}  /* Category column */
+td:nth-child(6) { width: 10%;}  /* Image column */
+td:nth-child(7) { width: 10%; }  /* Actions column */
+
+button {
+  padding: 5px 10px;
+  margin-right: 5px;
+  cursor: pointer;
+  font-size: .5rem;
+}
+
+.btnn {
+  background-color: #ff4d4d;
+  color: aliceblue;
+  font-size: .7rem;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.modal {
+  position: fixed; /* Fixed position to cover the viewport */
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+  display: flex; /* Use flexbox for centering */
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+}
+
+.modal-content {
+  background-color: #fff; /* White background for modal */
+  padding: 20px; /* Padding for modal content */
+  border-radius: 8px; /* Rounded corners */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Shadow for depth */
+}
+input[type="text"] {
+  width: calc(100% - 20px); /* Full width minus padding */
+  padding: 10px; /* Padding for input */
+  margin: 5px 0; /* Margin for spacing */
+  border: 1px solid #ccc; /* Light grey border */
+  border-radius: 4px; /* Rounded corners */
+}
+.item-image {
+  width: 50px; /* Fixed width for images */
+  height: auto; /* Maintain aspect ratio */
+}
+.id-columnn {
+  width: 1rem;  /* Adjust this as needed to fit the ID column */
+  word-wrap: break-word;
+  font-size: .6rem;
+  color: #999595;
+}
+.id-columnnn {
+  width: .7rem;  /* Adjust this as needed to fit the ID column */
+  word-wrap: break-word;
+  font-size: .6rem;
+  color: #999595;
+  
+}
+.id-columnnnn {
+  width: 2rem;  /* Adjust this as needed to fit the ID column */
+  word-wrap: break-word;
+  font-size: .6rem;
+  color: #999595;
+  
+}
+@media screen and (max-width: 768px) {
+  table {
+    width: 100%;
+    border: none;
+    overflow-x: auto; /* Make table scrollable on small screens */
+    display: block;
+  }
+
+  /* Stack table cells on top of each other on small screens */
+  tr {
+    
+    margin-bottom: 10px;
+  }
+  .cooo {
+    width: 8%;  /* Adjust this as needed to fit the ID column */
+    word-wrap: break-word;
+    background-color: #cb3c3c;
+ }
+
+  th, td {
+    
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    font-size: .8rem;
+  }
+
+  th {
+    background-color: #bd1c1c; /* Lighter grey for mobile headers */
+    border-bottom: none;
+  }
+  .id-columnnn {
+    width: 2rem;  /* Adjust this as needed to fit the ID column */
+    word-wrap: break-word;
+    font-size: .6rem;
+    color: #999595;
+    
+  }
+
+  td {
+    border: blacks;
+    
+    padding-left: 50%;
+    white-space: pre-wrap;
+    text-align: left;
+} }
+
+
+  
